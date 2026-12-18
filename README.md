@@ -2,6 +2,8 @@
 
 [Live website](https://rksunex-wedding.wavysugar65536.chatgpt.site) · [Wedding desk](https://rksunex-wedding.wavysugar65536.chatgpt.site/portal.html)
 
+[Windows setup](docs/SETUP.md) · [PHP aur React ka flow](docs/LEARN.md) · [38 files ki line-by-line guide](docs/lines/README.md) · [Tests aur remaining work](docs/STATUS.md) · [Transparent logo PNG](brand/RKSUNEX-Wedding.png)
+
 ![Wedding inspiration, AI illustration](studio/public/art/vows.webp)
 
 ## Pehle kaunsi file padhein?
