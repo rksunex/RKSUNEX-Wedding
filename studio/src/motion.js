@@ -54,3 +54,27 @@ function petals() {
     renderer.setAnimationLoop(frame);
     layer.replaceChildren(renderer.domElement);
 }
+// Fine pointer par hi magnetic movement lagao. MatchMedia settings badalne par GSAP cleanup karta hai.
+import {ScrollTrigger} from 'gsap/ScrollTrigger';
+gsap.registerPlugin(ScrollTrigger);
+const effects=gsap.matchMedia();
+function enhance() {
+    if (document.documentElement.classList.contains('still')) return;
+    effects.add('(prefers-reduced-motion: no-preference) and (min-width: 901px)',()=>{
+        const photo=document.querySelector('[data-parallax]');
+        gsap.fromTo(photo,{scale:1.16,yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:photo.parentElement,scrub:true}});
+        const buttons=[...document.querySelectorAll('.heroCopy .actions a')];
+        if (!matchMedia('(pointer:fine)').matches) return;
+        const controller=new AbortController();
+        for (const button of buttons) {
+            button.addEventListener('pointermove',event=>{
+                const box=button.getBoundingClientRect();
+                button.style.translate=(event.clientX-box.left-box.width/2)*.09+'px '+(event.clientY-box.top-box.height/2)*.16+'px';
+            },{signal:controller.signal});
+            button.addEventListener('pointerleave',()=>button.style.translate='',{signal:controller.signal});
+        }
+        return ()=>{controller.abort();buttons.forEach(button=>button.style.translate='');};
+    });
+}
+enhance();
+new MutationObserver(()=>{effects.revert();enhance();}).observe(document.documentElement,{attributeFilter:['class']});

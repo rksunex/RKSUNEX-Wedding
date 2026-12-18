@@ -26,9 +26,9 @@ function entrance() {
     if (still()) return;
     const gate = document.createElement('div');
     gate.className = 'gate';
-    gate.innerHTML = '<div></div><div></div><img src="' + new URL('art/crest.svg',import.meta.url) + '" alt=""><button>Skip intro</button>';
+    gate.innerHTML = '<div></div><div></div><img src="' + new URL('art/royal-rk.webp',import.meta.url) + '" alt=""><button>Skip intro</button>';
     document.body.append(gate);
-    const close = () => gate.remove();
+    const close = () => {gate.remove();document.querySelector('h1 i').classList.add('revealed');};
     gate.querySelector('button').onclick = close;
     setTimeout(close,2350);
 }
@@ -226,3 +226,4 @@ if ('IntersectionObserver' in window) {
     },{rootMargin:'-20% 0px -52% 0px'});
     all('main section[id]').forEach(section => nav.observe(section));
 }
+$('#terms').onclick = () => $('#conditions').showModal();
