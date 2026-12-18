@@ -1,0 +1,6 @@
+/vendor/
+.env
+/database/*.sqlite*
+/public/art/
+/public/*.css
+/public/*.js

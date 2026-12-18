@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#f8d493" stroke-width="1.6">
+<path d="M4 86V47Q4 32 17 31Q17 19 31 19Q47 14 50 3Q53 14 69 19Q83 19 83 31Q96 32 96 47V86"/>
+<path d="M50 36Q41 27 50 16Q59 27 50 36M50 36Q37 36 34 24Q46 24 50 36Q63 36 66 24Q54 24 50 36M18 88H41L50 93L59 88H82"/>
+<text x="10" y="74" fill="#f8d493" stroke="none" font-size="54" font-family="Georgia,serif">R</text>
+<text x="44" y="81" fill="#f8d493" stroke="none" font-size="48" font-family="Georgia,serif">K</text>
+</svg>

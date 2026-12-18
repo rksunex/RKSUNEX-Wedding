@@ -1,0 +1,16 @@
+#portal{overflow-wrap:anywhere;max-width:1200px;margin:auto;padding:6vw 5%;animation:lift .65s both}
+#portal section,#portal article{padding:24px;margin:20px 0;border:1px solid var(--edge);background:var(--dark)}
+#portal aside{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+#portal strong{color:var(--gold)}
+#portal summary{font-size:1.65rem}
+#portal dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px}
+#portal dd{white-space:pre-wrap;margin:0}
+#portal input,#portal textarea{margin-bottom:12px}
+#portal output{display:block;color:var(--gold);margin:12px auto}
+#portal .ledger{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:16px}
+#portal .ledger strong{font:2rem var(--serif);display:block}
+@media print{
+body,#portal,#portal article{background:white!important;color:black!important;padding:0;animation:none!important}
+#portal strong,#portal p{color:black}
+header,button,aside,#portal section,article:not(.paper),details,output,#portal>h2,#portal>input{display:none!important}
+}

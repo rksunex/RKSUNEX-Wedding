@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RKSUNEX Wedding · Wedding planners in Indore</title>
+<meta name="description" content="Explore wedding styling, venue planning, hospitality and destination wedding packages with RKSUNEX Wedding in Indore. Request a personal quote.">
+<meta name="theme-color" content="#330610">
+<link rel="icon" href="art/crest.svg">
+<link rel="preload" href="art/vows.webp" as="image">
+<link rel="stylesheet" href="royal.css">
+<script type="module" src="wedding.js"></script>
+<script type="module" src="motion.js"></script>
+</head>
+<body>
+<a class="skip" href="#contact">Skip to enquiry</a>
+<header>
+<a class="brand" href="#home" aria-label="RKSUNEX Wedding home"><img src="art/crest.svg" alt=""><span>RKSUNEX<i>Wedding</i></span></a>
+<nav id="menu" aria-label="Primary">
+<a href="#home">Home</a><a href="#story">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#contact">Contact</a>
+</nav>
+<div class="actions"><a class="outline" href="portal.html">Client login</a><button id="burger" aria-expanded="false" aria-controls="menu">Menu</button></div>
+</header>
+<main>
+<section id="home" aria-label="Wedding inspiration">
+<div class="slides"><img class="current" src="art/vows.webp" alt="Indian bride and groom framed by flowers at sunset"></div>
+<div class="petals" aria-hidden="true"></div>
+<div class="heroCopy">
+<div class="eyebrow">Wedding planners &nbsp; · &nbsp; Indore</div>
+<h1>Turn Possibility<br><i>Into Celebration</i></h1>
+<div class="actions"><a class="gold" href="#contact">Plan Your Wedding</a><a href="#gallery" class="outline">Explore Our Work</a></div>
+</div>
+<div class="controls">
+<div id="dots" role="group" aria-label="Choose image"></div>
+<a class="scroll" href="#story">Scroll to explore</a>
+<button id="pause">Pause motion</button>
+</div>
+</section>
+<section id="story" class="split space">
+<figure class="arch reveal"><img loading="lazy" src="art/haldi.webp" alt="A joyful haldi showered with marigold petals"></figure>
+<div class="reveal">
+<small>Our studio · Indore</small><h2>A celebration that<br><i>feels like home.</i></h2>
+<p>It might be the song your parents danced to, a grandmother’s recipe, or the moment both families gather under the mandap.</p>
+<p>At RKSUNEX Wedding, we start with the traditions you want to carry forward. We plan the venue, the people and the timing around those moments, with a budget you agree on first.</p>
+<a class="textlink" href="#packages">Explore planning fees</a>
+</div>
+</section>
+<section id="services" class="space">
+<div class="reveal"><small>From the first meeting to the vidaai</small><h2>Wedding <i>services</i></h2></div>
+<div class="split"><div id="serviceList" class="reveal"></div><figure class="arch reveal"><img id="serviceImage" loading="lazy" src="art/vows.webp" alt=""></figure></div>
+</section>
+<section id="gallery" class="space center">
+<div class="reveal"><small>The inspiration album</small><h2>Colours of <i>celebration</i></h2>
+<p>Explore the looks we can plan together. These are illustrative AI images.</p></div>
+<div class="tabs" id="filters"></div>
+<div class="mosaic"></div>
+</section>
+<section id="packages" class="space center">
+<div class="reveal"><small>Choose your planning service</small><h2>Wedding <i>packages</i></h2>
+<p>Indicative planning fees in INR. Venue, food, production, travel and taxes are extra. We confirm a written quote before booking.</p></div>
+<div class="cards"></div>
+<div class="estimate reveal">
+<div><small>Budget calculator</small><h3>Your first <i>estimate</i></h3><p>Planning fee plus a meal budget for one function. Adjust the figures to suit your plans.</p></div>
+<div class="fields">
+<label>Package<select id="tier"></select></label>
+<label>Guests<input id="guests" type="number" value="100" min="1" max="5000"></label>
+<label>Per plate (₹)<input id="plate" type="number" value="1500" min="1" max="50000"></label>
+<output id="sum" aria-live="polite"></output>
+<a href="#contact" class="textlink" id="useEstimate">Use in enquiry</a></div>
+</div>
+</section>
+<section class="journey space center"><small>Planning together</small><h2 class="reveal">From hello <i>to pheras</i></h2>
+<div class="path">
+<div class="reveal"><h3>Meet</h3>Share rituals, dates and budget.</div>
+<div class="reveal"><h3>Design</h3>Choose a venue and a visual direction.</div>
+<div class="reveal"><h3>Confirm</h3>Review quotes and the run sheet.</div>
+<div class="reveal"><h3>Celebrate</h3>Leave the vendor calls to our team.</div>
+</div></section>
+<section id="faq" class="space split"><div class="reveal"><small>Planning notes</small><h2>Your <i>questions</i></h2></div><div id="answers" class="reveal"></div></section>
+<section id="contact" class="space split">
+<div class="reveal"><small>Indore & destinations across India</small><h2>Tell us about<br><i>your wedding.</i></h2>
+<p>Request a proposal for your dates. You can also <a href="portal.html">sign in first</a> to track this enquiry and future quotes.</p>
+<a class="textlink mail"></a><p id="city"></p></div>
+<form method="post" class="fields reveal" id="lead">
+<label>Your name<input autocomplete="name" required name="name" maxlength="80"></label>
+<label>Phone with country code<input type="tel" autocomplete="tel" required name="phone" placeholder="+91" maxlength="24"></label>
+<label>Wedding date<input type="date" required name="date"></label>
+<label>City or venue<input required name="city" maxlength="90"></label>
+<label>Guest count<input type="number" name="guests" required min="1" max="5000"></label>
+<label>Planning service<select name="tier"></select></label>
+<label class="wide">Tell us more (optional)<textarea rows="3" name="note" maxlength="700"></textarea></label>
+<label hidden>Do not fill<input name="fax" tabindex="-1" autocomplete="off"></label>
+<label class="wide consent"><input type="checkbox" name="consent" required> I agree to storage of my details for planning and follow-up. <button type="button" id="privacy">Privacy</button></label>
+<button class="gold wide">Request a proposal</button>
+<output class="wide" id="result" role="status"></output>
+</form>
+</section>
+</main>
+<footer><a href="#home" class="brand">RKSUNEX Wedding</a><a href="#faq">FAQs</a><a href="portal.html">My wedding</a><button id="replay">Replay entrance</button><button id="motion">Pause motion</button></footer>
+<dialog id="viewer"><button class="close" aria-label="Close">×</button><img alt=""><div class="tabs"><button id="prev">Previous</button><span></span><button id="next">Next</button></div></dialog>
+<dialog id="notice"><button class="close" aria-label="Close">×</button><h3>Privacy</h3><p>We store the details you submit to answer enquiries and manage your celebration. Authorised planners can see your enquiry. Signing in links new requests to your identifier. Guest submissions stay outside the client portal.</p><p>We use a network fingerprint to limit spam and remember if the entrance has played in this tab. Contact us for access, correction or deletion.</p><a class="textlink mail"></a></dialog>
+<noscript>Enable JavaScript for the gallery and enquiry form, or email rksunex@gmail.com.</noscript>
+</body>
+</html>
